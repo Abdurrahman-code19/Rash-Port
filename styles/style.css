@@ -1,0 +1,269 @@
+        :root {
+            --bg-primary: #1D283A;
+            --bg-secondary: #F7F8FA;
+            --accent: #66FFE0;
+            --text-primary: #F7F8FA;
+            --text-secondary: #728191;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Sora', sans-serif;
+        }
+        
+        .section-padding {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        .card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 1.5rem;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 255, 224, 0.1);
+            border-color: rgba(102, 255, 224, 0.3);
+        }
+        
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-primary);
+            border-radius: 0.75rem;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            box-shadow: 0 0 20px rgba(102, 255, 224, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--text-secondary);
+            border-radius: 0.75rem;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--accent);
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 1.5rem;
+            width: 2px;
+            height: calc(100% + 1rem);
+            background-color: var(--text-secondary);
+        }
+        
+        .timeline-item:last-child::after {
+            display: none;
+        }
+        
+        .process-step {
+            text-align: center;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-5px);
+        }
+        
+        .process-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: rgba(102, 255, 224, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: var(--accent);
+            font-size: 1.5rem;
+        }
+        
+        .skill-badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 2rem;
+            padding: 0.5rem 1.25rem;
+            margin: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .skill-badge:hover {
+            background-color: rgba(102, 255, 224, 0.1);
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background-color: var(--accent);
+            color: var(--bg-primary);
+            transform: translateY(-3px);
+        }
+        
+        .testimonial-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 1.5rem;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(102, 255, 224, 0.3);
+        }
+        
+        .form-input {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.75rem;
+            padding: 0.75rem 1rem;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(102, 255, 224, 0.1);
+        }
+        
+        .light-section {
+            background-color: var(--bg-secondary);
+            color: var(--bg-primary);
+        }
+        
+        .light-section .card {
+            background-color: white;
+            color: var(--bg-primary);
+            box-shadow: 0 10px 30px rgba(29, 40, 58, 0.1);
+        }
+        
+        .light-section .section-title::after {
+            background-color: var(--bg-primary);
+        }
+        
+        .light-section .skill-badge {
+            background-color: rgba(29, 40, 58, 0.05);
+            color: var(--bg-primary);
+            border: 1px solid rgba(29, 40, 58, 0.1);
+        }
+        
+        .light-section .skill-badge:hover {
+            background-color: rgba(29, 40, 58, 0.1);
+            border-color: var(--bg-primary);
+        }
+        
+        .light-section .social-icon {
+            background-color: rgba(29, 40, 58, 0.05);
+            color: var(--bg-primary);
+        }
+        
+        .light-section .social-icon:hover {
+            background-color: var(--bg-primary);
+            color: var(--bg-secondary);
+        }
+        
+        .light-section .testimonial-card {
+            background-color: white;
+            color: var(--bg-primary);
+            box-shadow: 0 10px 30px rgba(29, 40, 58, 0.1);
+        }
+        
+        .light-section .form-input {
+            background-color: rgba(29, 40, 58, 0.05);
+            color: var(--bg-primary);
+            border: 1px solid rgba(29, 40, 58, 0.1);
+        }
+        
+        .light-section .form-input:focus {
+            border-color: var(--bg-primary);
+            box-shadow: 0 0 0 3px rgba(29, 40, 58, 0.1);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        @media (max-width: 768px) {
+            .section-padding {
+                padding-top: 4rem;
+                padding-bottom: 4rem;
+            }
+        }
